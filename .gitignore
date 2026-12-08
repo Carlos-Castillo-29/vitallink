@@ -1,0 +1,15 @@
+# Credenciales: nunca al repositorio
+secretos.h
+local.properties
+*.jks
+*.keystore
+
+# Compilados y temporales
+*.bin
+build/
+.gradle/
+.kotlin/
+.idea/
+*.iml
+captures/
+.DS_Store
